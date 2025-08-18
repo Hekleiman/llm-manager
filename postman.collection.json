@@ -1,0 +1,20 @@
+{
+  "info": { "name": "LLM Manager", "_postman_id": "scaffold-3", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json" },
+  "item": [
+    { "name": "Auth - Signup", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"email\": \"me@example.com\",\n  \"password\": \"password123\"\n}" }, "url": "{{SERVER}}/api/auth/signup" } },
+    { "name": "Auth - Login", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"email\": \"me@example.com\",\n  \"password\": \"password123\"\n}" }, "url": "{{SERVER}}/api/auth/login" } },
+    { "name": "Auth - Me", "request": { "method": "GET", "url": "{{SERVER}}/api/auth/me" } },
+    { "name": "Auth - Logout", "request": { "method": "POST", "url": "{{SERVER}}/api/auth/logout" } },
+
+    { "name": "Models - Available", "request": { "method": "GET", "url": "{{SERVER}}/api/models/available" } },
+    { "name": "Models - Installed", "request": { "method": "GET", "url": "{{SERVER}}/api/models/installed" } },
+    { "name": "Models - Install", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"name\": \"codellama:7b\"\n}" }, "url": "{{SERVER}}/api/models/install" } },
+    { "name": "Models - Uninstall", "request": { "method": "DELETE", "url": "{{SERVER}}/api/models/codellama:7b" } },
+    { "name": "Models - Select", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"name\": \"codellama:7b\"\n}" }, "url": "{{SERVER}}/api/models/select" } },
+
+    { "name": "SSE Generate", "request": { "method": "GET", "url": "{{SERVER}}/api/generate?prompt=hello%20world&action=explain&model=codellama:7b" } },
+    { "name": "Health", "request": { "method": "GET", "url": "{{SERVER}}/api/health" } },
+    { "name": "Hardware", "request": { "method": "GET", "url": "{{SERVER}}/api/hardware" } }
+  ],
+  "variable": [{ "key": "SERVER", "value": "http://localhost:4000" }]
+}

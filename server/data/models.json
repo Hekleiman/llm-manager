@@ -1,0 +1,50 @@
+[
+  {
+    "name": "codellama:7b",
+    "sizeMB": 3900,
+    "requirements": { "ramGB": 16, "gpuVramGB": 8, "notes": "CPU ok; GPU preferred." }
+  },
+  {
+    "name": "deepseek-coder:6.7b",
+    "sizeMB": 3600,
+    "requirements": { "ramGB": 16, "gpuVramGB": 8, "notes": "Strong for code completion." }
+  },
+  {
+    "name": "starcoder2:7b",
+    "sizeMB": 4200,
+    "requirements": { "ramGB": 16, "gpuVramGB": 8, "notes": "Good multilingual code support." }
+  },
+
+  {
+    "name": "devstral:latest",
+    "sizeMB": 5000,
+    "requirements": { "ramGB": 24, "gpuVramGB": 12, "notes": "Baseline DevStral." }
+  },
+  {
+    "name": "devstral:24b-small-2505-q8_0",
+    "sizeMB": 7800,
+    "requirements": { "ramGB": 32, "gpuVramGB": 16, "notes": "Q8_0 quant; faster on strong GPUs." }
+  },
+  {
+    "name": "devstral:24b-small-2505-q4_K_M",
+    "sizeMB": 5200,
+    "requirements": { "ramGB": 24, "gpuVramGB": 12, "notes": "Q4_K_M quant; lighter footprint." }
+  },
+
+  
+  {
+    "name": "llama3.1:8b-instruct",
+    "sizeMB": 4800,
+    "requirements": { "ramGB": 16, "gpuVramGB": 8, "notes": "General-purpose instruct." }
+  },
+  {
+    "name": "llama3.1:8b",
+    "sizeMB": 4800,
+    "requirements": { "ramGB": 16, "gpuVramGB": 8, "notes": "Base model; not instruction-tuned." }
+  },
+  {
+    "name": "qwen2.5-coder:7b",
+    "sizeMB": 4200,
+    "requirements": { "ramGB": 16, "gpuVramGB": 8, "notes": "Code-focused; strong reasoning." }
+  }
+]
